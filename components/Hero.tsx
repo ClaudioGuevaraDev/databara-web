@@ -9,7 +9,7 @@ export default function Hero() {
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            PostgreSQL today — more engines coming soon
+            PostgreSQL · MySQL · MariaDB · SQLite · SQL Server
           </span>
 
           <h1 className="mt-5 text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
@@ -21,9 +21,9 @@ export default function Hero() {
           </h1>
 
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-            Databara is a fast, lightweight desktop client for PostgreSQL. Native
-            performance, a schema-aware SQL editor and a multi-connection
-            workspace.
+            Databara is a fast, lightweight desktop client for PostgreSQL, MySQL,
+            MariaDB, SQLite and SQL Server. Native performance, a schema-aware SQL
+            editor and a multi-connection workspace.
           </p>
 
           <div className="mt-5 flex flex-wrap items-center gap-3">

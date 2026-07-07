@@ -16,16 +16,16 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   ),
-  title: "Databara — A modern PostgreSQL desktop client",
+  title: "Databara — A modern, multi-engine desktop database client",
   description:
-    "Databara is a fast, lightweight, native desktop database client for PostgreSQL. Built with Tauri, React and Rust. Free and open source.",
+    "Databara is a fast, lightweight, native desktop client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. Built with Tauri, React and Rust. Free and open source.",
   icons: {
     icon: "/databara-logo.png",
   },
   openGraph: {
-    title: "Databara — A modern PostgreSQL desktop client",
+    title: "Databara — A modern, multi-engine desktop database client",
     description:
-      "Fast, native, and lightweight. A desktop client for PostgreSQL — free and open source.",
+      "Fast, native, and lightweight. One desktop client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server — free and open source.",
     images: ["/databara-logo.png"],
     type: "website",
   },

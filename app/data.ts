@@ -20,53 +20,85 @@ export const DOWNLOADS = {
   ],
 } as const;
 
+export const ENGINES = [
+  { name: "PostgreSQL", logo: "postgres" },
+  { name: "MySQL", logo: "mysql" },
+  { name: "MariaDB", logo: "mariadb" },
+  { name: "SQLite", logo: "sqlite" },
+  { name: "SQL Server", logo: "mssql" },
+] as const;
+
 export const FEATURES = [
   {
-    title: "Native PostgreSQL client",
+    title: "Five databases, one client",
     description:
-      "Connect to your databases over plain, Prefer or Require TLS. Fast and native, with no Electron bloat.",
-    icon: "plug",
+      "Connect to PostgreSQL, MySQL, MariaDB, SQLite and SQL Server from a single fast, native app — no Electron bloat.",
+    icon: "database",
   },
   {
-    title: "Schema Explorer",
+    title: "Schema explorer",
     description:
-      "Browse schemas, tables, views, columns and indexes pulled straight from pg_catalog.",
+      "Browse schemas, tables, views, columns and indexes in a resizable tree that jumps straight to what you select.",
     icon: "tree",
   },
   {
     title: "Smart SQL editor",
     description:
-      "A Monaco-powered editor with schema-aware autocompletion, so you write queries faster.",
+      "A Monaco-powered editor with schema-aware autocompletion for tables, columns and aliases, so you write queries faster.",
     icon: "code",
-  },
-  {
-    title: "Paginated results",
-    description:
-      "Run SELECT / WITH / RETURNING queries and page through rows. Other statements report rows affected.",
-    icon: "rows",
   },
   {
     title: "Multi-connection workspace",
     description:
-      "Every query tab keeps its own results, across all of your connected databases at once.",
+      "Open many databases across engines at once. Every query tab keeps its own SQL and results.",
     icon: "tabs",
   },
   {
-    title: "Security first",
+    title: "Results, your way",
     description:
-      "Saved connection drafts live locally and passwords are never stored — you're prompted on reconnect.",
+      "Page through rows (50–500 at a time), switch between Table and JSON views, and read typed values at a glance.",
+    icon: "rows",
+  },
+  {
+    title: "Export to CSV & JSON",
+    description:
+      "Save the current page or the full result set as CSV or JSON, to any location you pick.",
+    icon: "export",
+  },
+  {
+    title: "One-click .sql backups",
+    description:
+      "Dump schema and data to a .sql file with live progress. Available for PostgreSQL and SQLite.",
+    icon: "backup",
+  },
+  {
+    title: "Portable configuration",
+    description:
+      "Export your connections and settings to a file and import them on another machine — passwords optional.",
+    icon: "sync",
+  },
+  {
+    title: "Keyboard-first",
+    description:
+      "Run queries, switch tabs, page results and more with global shortcuts. Press Ctrl/Cmd + / for the full list.",
+    icon: "keyboard",
+  },
+  {
+    title: "Secure by default",
+    description:
+      "Passwords are kept in your OS keychain — Credential Manager, Keychain or Secret Service — never in plain text.",
     icon: "shield",
   },
   {
-    title: "Refined dark theme",
+    title: "Speaks your language",
     description:
-      "A polished deep-navy theme with a cyan accent, designed to be easy on the eyes.",
-    icon: "moon",
+      "A polished interface localized into 9 languages, including English, Spanish, French, German and more.",
+    icon: "globe",
   },
   {
-    title: "Cross-platform",
+    title: "Light, dark & cross-platform",
     description:
-      "Ships as native installers for Windows, macOS and Linux. One client, every machine.",
+      "Light, dark or system theme, native installers for Windows, macOS and Linux, and a built-in auto-updater.",
     icon: "devices",
   },
 ] as const;

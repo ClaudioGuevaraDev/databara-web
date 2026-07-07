@@ -17,9 +17,10 @@ export default function Community() {
             Have feedback or an idea? Let&apos;s build it together.
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-muted">
-            Databara starts with PostgreSQL, and more database engines are on the
-            way. Star the repo to follow along, open an issue, or propose a
-            feature — every bit of feedback shapes what comes next. 🐻⭐
+            Databara already speaks PostgreSQL, MySQL, MariaDB, SQLite and SQL
+            Server — and it keeps getting better. Star the repo to follow along,
+            open an issue, or propose a feature — every bit of feedback shapes
+            what comes next. 🐻⭐
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

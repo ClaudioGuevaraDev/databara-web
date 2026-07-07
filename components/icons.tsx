@@ -70,13 +70,29 @@ export function DownloadIcon(props: IconProps) {
 }
 
 const featureIcons: Record<string, ReactElement> = {
-  plug: <path d="M9 3v5m6-5v5M7 8h10v3a5 5 0 0 1-10 0V8zm5 8v5" />,
+  database: (
+    <path d="M12 3c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+  ),
   tree: <path d="M5 4h6v4H5V4zm8 6h6v4h-6v-4zm0 6h6v4h-6v-4zM8 8v10m0-5h5" />,
   code: <path d="M9 8l-4 4 4 4m6-8l4 4-4 4" />,
   rows: <path d="M3 5h18M3 12h18M3 19h18" />,
   tabs: <path d="M4 7h6v13H4V7zm10-3h6v16h-6V4z" />,
+  export: (
+    <path d="M12 15V3m0 0L8 7m4-4l4 4M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+  ),
+  backup: (
+    <path d="M5 3h11l3 3v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 0v5h7M8 13h8v6H8z" />
+  ),
+  sync: (
+    <path d="M4 9a8 8 0 0 1 13-3l3 3m0-4v4h-4M20 15a8 8 0 0 1-13 3l-3-3m0 4v-4h4" />
+  ),
+  keyboard: (
+    <path d="M3 6h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm3 4h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10" />
+  ),
   shield: <path d="M12 3l8 3v6c0 4-3.5 7.5-8 9-4.5-1.5-8-5-8-9V6l8-3zm-2.5 9l2 2 3.5-4" />,
-  moon: <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3 6.6 6.6 0 0 0 21 12.8z" />,
+  globe: (
+    <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 0c2.6 2.4 2.6 15.6 0 18m0-18c-2.6 2.4-2.6 15.6 0 18M3 12h18" />
+  ),
   devices: <path d="M3 5h13v8H3V5zm0 12h13M18 9h3v8h-3V9z" />,
 };
 
@@ -84,6 +100,77 @@ export function FeatureIcon({ name, ...props }: { name: string } & IconProps) {
   return (
     <svg {...base} {...props}>
       {featureIcons[name] ?? featureIcons.code}
+    </svg>
+  );
+}
+
+// Simplified, brand-colored engine marks (white emblem on a brand-tinted tile).
+// These are recognizable placeholders — swap in official brand SVGs when available.
+const engineLogos: Record<string, { color: string; mark: ReactElement }> = {
+  postgres: {
+    color: "#4A7FA8",
+    mark: (
+      <>
+        <path
+          fill="#fff"
+          d="M16.6 7.9C15.7 6.7 14 6 12 6 8.7 6 6 8.1 6 10.9c0 1.4.6 2.6 1.6 3.5v2.3c0 .3.2.5.5.5h1.3c.3 0 .5-.2.5-.5v-.8c.6.2 1.2.3 1.9.3.3 0 .6 0 .9-.1v.6c0 .3.2.5.5.5h1.3c.3 0 .5-.2.5-.5v-1.3c.5-.4 1-.9 1.3-1.5.9.1 1.5-.4 1.7-1.1.2-.7-.1-1.6-.7-2 .1-.6-.1-1.2-.6-1.5-.4-.2-.9-.2-1.3 0z"
+        />
+        <circle cx="13.9" cy="10.1" r=".85" fill="#4A7FA8" />
+      </>
+    ),
+  },
+  mysql: {
+    color: "#11829E",
+    mark: (
+      <path
+        fill="#fff"
+        d="M4 10.2c3-.9 5.9-.4 7.9 1.1 1-1.9 2.9-3.3 5.4-3.3-.5 1.1-.4 2.2.2 3 .8 1.1.7 2.7-.3 3.8-1.3 1.5-3.3 2.3-5.5 2.3-2.9 0-5.5-1.6-6.6-4.2.9.2 1.8.2 2.7-.1C6 14.7 4.7 13.6 4 12z"
+      />
+    ),
+  },
+  mariadb: {
+    color: "#B9825E",
+    mark: (
+      <path
+        fill="#fff"
+        d="M18.7 8.1c-.4 0-.7.3-1.1.8-.6.8-1.4 1.6-2.6 1.9-1 .3-1.7.6-2.4 1.2-.6.5-1 1.2-1.5 1.9-.5.6-1 .9-1.9.9-1.7 0-2.5-1-3.2-1-.3 0-.5.2-.5.5 0 .9 1.4 2.1 3.5 2.1 1.5 0 2.6-.4 3.6-.9 1.3-.7 2.2-1.6 3.4-2.2.9-.5 1.6-.8 2.1-1.6.5-.7.6-1.6.6-2.6 0-.6-.2-1-.5-1-.5 0-.6.6-1 .6-.2 0-.3-.2-.3-.4 0-.3.3-.5.3-.7z"
+      />
+    ),
+  },
+  sqlite: {
+    color: "#2C82B8",
+    mark: (
+      <path
+        fill="#fff"
+        d="M18 5c-4 0-9 2.9-11 7.9-.6 1.5-.9 3-.9 4.2L4.6 18.7a.7.7 0 0 0 1 1l1.5-1.5c1.3 0 2.8-.3 4.3-.9C16.4 15.3 19 10.3 19 6a1 1 0 0 0-1-1zm-3.6 4.4-4.2 4.2"
+      />
+    ),
+  },
+  mssql: {
+    color: "#C6413A",
+    mark: (
+      <>
+        <path
+          fill="#fff"
+          d="M12 5c3.3 0 6 1 6 2.3v9.4C18 18 15.3 19 12 19s-6-1-6-2.3V7.3C6 6 8.7 5 12 5z"
+        />
+        <path
+          fill="none"
+          stroke="#C6413A"
+          strokeWidth="1"
+          d="M18 7.5c0 1.3-2.7 2.3-6 2.3S6 8.8 6 7.5M18 12c0 1.3-2.7 2.3-6 2.3S6 13.3 6 12"
+        />
+      </>
+    ),
+  },
+};
+
+export function EngineLogo({ name, ...props }: { name: string } & IconProps) {
+  const engine = engineLogos[name] ?? engineLogos.postgres;
+  return (
+    <svg viewBox="0 0 24 24" width={24} height={24} {...props}>
+      <rect x="0" y="0" width="24" height="24" rx="6" fill={engine.color} />
+      {engine.mark}
     </svg>
   );
 }
